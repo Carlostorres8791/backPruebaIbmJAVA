@@ -1,0 +1,39 @@
+2025-08-25 11:31:34 [restartedMain] INFO  c.b.p.i.b.BackendPruebaIbmApplication - Starting BackendPruebaIbmApplication using Java 21.0.2 with PID 24084 (D:\pruebaTecnicaIBM\backendPruebaIBM\target\classes started by escol in D:\pruebaTecnicaIBM\backendPruebaIBM)
+2025-08-25 11:31:34 [restartedMain] INFO  c.b.p.i.b.BackendPruebaIbmApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-25 11:31:34 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-25 11:31:34 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-25 11:31:36 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-25 11:31:36 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-25 11:31:36 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-25 11:31:36 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-08-25 11:31:36 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-25 11:31:36 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2026 ms
+2025-08-25 11:31:36 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-08-25 11:31:36 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-25 11:31:37 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-08-25 11:31:37 [restartedMain] INFO  c.b.p.i.b.BackendPruebaIbmApplication - Started BackendPruebaIbmApplication in 4.089 seconds (process running for 5.531)
+2025-08-25 11:32:04 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-25 11:32:04 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-25 11:32:04 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-08-25 11:32:04 [http-nio-8080-exec-2] INFO  c.b.p.i.b.controller.AuthController - Intento de login para el usuario. admin
+2025-08-25 11:32:04 [http-nio-8080-exec-2] INFO  c.b.p.i.b.service.AuthService - AuthService.authenticate user='admin'
+2025-08-25 11:32:04 [http-nio-8080-exec-2] INFO  c.b.p.i.b.soap.MockSoapAuthClient - [MOCK SOAP] Autenticando user='admin'
+2025-08-25 11:32:04 [http-nio-8080-exec-2] INFO  c.b.p.i.b.service.AuthService - Resultado autenticación para 'admin': resultCode=0
+2025-08-25 11:32:04 [http-nio-8080-exec-2] INFO  c.b.p.i.b.controller.AuthController - Login Exitoso para usuario: admin
+2025-08-25 11:33:19 [http-nio-8080-exec-5] INFO  c.b.p.i.b.controller.AuthController - Intento de login para el usuario. admi
+2025-08-25 11:33:19 [http-nio-8080-exec-5] INFO  c.b.p.i.b.service.AuthService - AuthService.authenticate user='admi'
+2025-08-25 11:33:19 [http-nio-8080-exec-5] INFO  c.b.p.i.b.soap.MockSoapAuthClient - [MOCK SOAP] Autenticando user='admi'
+2025-08-25 11:33:19 [http-nio-8080-exec-5] INFO  c.b.p.i.b.service.AuthService - Resultado autenticación para 'admi': resultCode=1
+2025-08-25 11:33:19 [http-nio-8080-exec-5] WARN  c.b.p.i.b.controller.AuthController - Login Fallido para usuario: admi
+2025-08-25 11:33:48 [http-nio-8080-exec-6] INFO  c.b.p.i.b.controller.AuthController - Intento de login para el usuario. admin
+2025-08-25 11:33:48 [http-nio-8080-exec-6] INFO  c.b.p.i.b.service.AuthService - AuthService.authenticate user='admin'
+2025-08-25 11:33:48 [http-nio-8080-exec-6] INFO  c.b.p.i.b.soap.MockSoapAuthClient - [MOCK SOAP] Autenticando user='admin'
+2025-08-25 11:33:48 [http-nio-8080-exec-6] INFO  c.b.p.i.b.service.AuthService - Resultado autenticación para 'admin': resultCode=0
+2025-08-25 11:33:48 [http-nio-8080-exec-6] INFO  c.b.p.i.b.controller.AuthController - Login Exitoso para usuario: admin
+2025-08-25 11:38:26 [http-nio-8080-exec-8] INFO  c.b.p.i.b.controller.AuthController - Intento de login para el usuario. admin
+2025-08-25 11:38:26 [http-nio-8080-exec-8] INFO  c.b.p.i.b.service.AuthService - AuthService.authenticate user='admin'
+2025-08-25 11:38:26 [http-nio-8080-exec-8] INFO  c.b.p.i.b.soap.MockSoapAuthClient - [MOCK SOAP] Autenticando user='admin'
+2025-08-25 11:38:26 [http-nio-8080-exec-8] INFO  c.b.p.i.b.service.AuthService - Resultado autenticación para 'admin': resultCode=0
+2025-08-25 11:38:26 [http-nio-8080-exec-8] INFO  c.b.p.i.b.controller.AuthController - Login Exitoso para usuario: admin
+2025-08-25 12:13:42 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-25 12:13:42 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
